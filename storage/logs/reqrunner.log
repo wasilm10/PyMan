@@ -1,0 +1,8 @@
+2026-03-17 22:27:29,193 | INFO | Sending GET request to https://postman-echo.com/get?foo1=bar1&foo2=bar2
+2026-03-17 22:27:29,671 | INFO | Response: 200 | 476.08 ms
+2026-03-17 22:30:08,577 | INFO | Sending GET request to http://localhost:8080/employees/list
+2026-03-17 22:30:08,637 | INFO | Response: 200 | 57.27 ms
+2026-03-17 22:34:05,039 | INFO | Sending GET request to https://pokeapi.co/api/v2/pokemon/ditto
+2026-03-17 22:34:05,132 | INFO | Response: 200 | 91.32 ms
+2026-03-17 22:39:20,426 | INFO | Sending GET request to https://pokeapi.co/api/v2/pokemon/ditto
+2026-03-17 22:39:20,542 | INFO | Response: 200 | 114.15 ms
